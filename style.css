@@ -363,7 +363,7 @@ img{
 .texto-pequeno {
     font-family: var(--text-parrafo);
     font-size: 0.875rem;
-    color: #8b5cf6;
+    color: #4704F1;
     transition: color 0.3s ease;
 }
 .project-card:hover .texto-pequeno {
